@@ -35,7 +35,7 @@ body{
 	background-color: cyan;
 }
 .number, .empty:hover{
-	background-color
+	background-color: lightseagreen;
 }
 .number, .operator{
 	cursor: pointer;
